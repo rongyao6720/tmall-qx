@@ -1,0 +1,9 @@
+# 天猫去广告 - 广告/统计域名拦截
+# 由 Loon 插件「天猫去广告」(xingjiu29/Tmall) 的 [Rule] 转换
+# 注:原插件中 8 条 AND/QUIC 规则(强制 TCP 以便 MITM)圈叉不支持,未转换
+host-suffix, tanx.com, reject
+host, adashx.m.taobao.com, reject
+host, h-adashx.ut.taobao.com, reject
+host, adashbc.ut.taobao.com, reject
+host, adashxgc.ut.taobao.com, reject
+host, mtl.alibaba-inc.com, reject
